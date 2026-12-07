@@ -1,0 +1,6 @@
+{
+  "name": "E³ — Explain. Explore. Evolve.",
+  "description": "An interactive teach-to-learn AI classroom and collaborative Pomodoro study room platform for students.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
